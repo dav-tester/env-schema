@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-schema"
+version = "1.6.0"
+description = "Validate and coerce environment variables against a declarative schema"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "dav-tester"}]
+keywords = ["env", "environment", "config", "validation", "schema", "settings"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/dav-tester/env-schema"
+
+[tool.setuptools]
+packages = ["env_schema"]
